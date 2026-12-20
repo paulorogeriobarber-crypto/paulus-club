@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Paulu's Barbershop">
+  <!-- Marcador provisório: substitua este arquivo pela logomarca oficial da Paulu's Barbershop. -->
+  <circle cx="60" cy="60" r="56" fill="none" stroke="#C29E78" stroke-width="2"/>
+  <circle cx="60" cy="60" r="49" fill="none" stroke="#C29E78" stroke-width="0.75" stroke-dasharray="2 3"/>
+  <text x="60" y="76" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="50" fill="#C29E78">P</text>
+</svg>

@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-verde: #0a332a;
+  --color-verde-claro: #134a3d;
+  --color-dourado: #c29e78;
+  --color-dourado-escuro: #8f6f4e;
+  --color-branco: #fcfcfc;
+  --color-grafite: #151515;
+  --color-cinza: #6b6b66;
+  --color-linha: #e6e1d8;
+  --color-alerta: #b5483a;
+
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Cormorant Garamond", ui-serif, Georgia, "Times New Roman", serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background: var(--color-branco);
+  color: var(--color-grafite);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv11", "ss01";
+  font-variant-numeric: lining-nums;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-4 whitespace-nowrap text-[15px] font-semibold tracking-wide transition select-none;
+    @apply focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dourado;
+    @apply disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-primary {
+    @apply bg-verde text-branco hover:bg-verde-claro active:scale-[0.99];
+  }
+  .btn-gold {
+    @apply bg-dourado text-grafite hover:brightness-105 active:scale-[0.99];
+  }
+  .btn-outline {
+    @apply border border-linha bg-white text-grafite hover:border-dourado;
+  }
+  .btn-danger-outline {
+    @apply border border-alerta/40 bg-white text-alerta hover:bg-alerta/5;
+  }
+  .card {
+    @apply rounded-2xl border border-linha bg-white shadow-[0_1px_2px_rgba(21,21,21,0.04)];
+  }
+  .field-label {
+    @apply mb-1.5 block text-sm font-medium text-grafite;
+  }
+  .field-input {
+    @apply block min-h-12 w-full rounded-xl border border-linha bg-white px-4 text-base text-grafite placeholder:text-cinza/70;
+    @apply focus:border-dourado focus:outline-none focus:ring-4 focus:ring-dourado/20;
+    @apply aria-invalid:border-alerta aria-invalid:ring-alerta/15;
+  }
+  .field-error {
+    @apply mt-1.5 text-sm text-alerta;
+  }
+  .eyebrow {
+    @apply text-[11px] font-semibold tracking-[0.22em] uppercase text-dourado;
+  }
+}
